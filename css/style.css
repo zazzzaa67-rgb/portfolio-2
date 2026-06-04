@@ -25,7 +25,8 @@ header{
     display : flex ;
     font-weight: bold;
     align-items: center;
-    gap : 0.5rem
+    gap: .5rem;
+    
 }
 nav ul {
     display :flex; 
@@ -39,9 +40,6 @@ a{
     color : #252525;
 }
 
-h1{
-    width : 70%;
-}
 .introText{
     line-height: 1.5rem;
     font-weight: 600;
@@ -53,14 +51,14 @@ h1{
     background-size: cover;
     background-position: center;
     width: 100%;
-    height: 500px ;
+    height: 400px ;
     color: white;
     padding: 1rem 1.5rem ;
     margin-bottom: 2rem;
     display: block;
 }
 h1{
-    width : 70%;
+    width : 60%;
     max-width: 400px;
 }
 #home , .post , #the-road{
@@ -73,27 +71,24 @@ h1{
     display: flex;
     flex-direction: column;
     text-align: left;
-    width: 85%;
+    width: 80%;
     margin: 10px auto;
     font-weight: 500;
     line-height: 2rem ;
-    font-size: 1.7rem;
+    font-size: 1.2rem;
 
 }
 .post-img{
     height: fit-content;
-    height: 500px;
+    height: 300px;
     margin : 10px auto;
     width: 100%;
     border-radius: 3px;
 
 }
-img{
-    width : 300px ;
-}
 .post-history{
     font-weight: 500;
-    font-size: 1.5rem;
+    font-size: 1.1rem;
     margin: 0;
 }
 .post-text{
@@ -103,7 +98,7 @@ footer{
     display: flex;
     width: 100%;
     background-color: black;
-    height: 15rem;
+    height: 12rem;
     margin: 1.5rem 0 ;
     color : #ffffff;
     font-weight: bold;
@@ -115,7 +110,7 @@ footer a {
     color: #ffffff;
     text-decoration: none;
     margin-bottom: 1rem;
-    font-size: 1.5rem;
+    font-size: 1.2rem;
 }
 
 
@@ -123,38 +118,85 @@ footer a {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    padding : .5rem 3rem;
+    padding : .3rem 1.5rem;
 }
 .my-journy{
     font-weight: bold;
-    font-size: 3rem;
-    width : 70%;
-    max-width: 600px ;
+    font-size: 2rem;
+    width : 100%;
     max-width: 31.25rem;
 }
 #laptop-photo{
     width : 100%;
-    margin: 1em auto;
-    height: 500px;
+    margin: .8em auto;
+    height: 350px;
     border-radius: 3px;
 }
-.the-road-text{
+.the-road-text ,.aboutme-text{
     width : 95%;
-    font-size: 2rem;
-    line-height: 3rem;
+    font-size: 1.5rem;
+    line-height: 2.1rem;
     font-weight: 500;
+
 }
 h3{
-    font-size: 2.5rem;
+    max-width: 500px;
+    font-size: 2rem;
+    width: 100%;
+    color: #252525;
+
+
 }
 .subheading{
     margin: 10px auto;
     font-weight: bold;
-    font-size: 2rem;
+    font-size: 1.5rem;
 
 }
 #Aboutme{
     display : flex;
     flex-direction: column;
-    padding: 1rem 3rem ;
+}
+.aboutmecon{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1.5rem;;
+}
+#end-footer{
+    margin-bottom: 0;
+}
+.my-photo{
+    width: 70%;
+}
+.my-name{
+    width : 100%;
+    display: flex;
+    flex-direction: column;
+
+}
+.articles{
+    width: 100%;
+}
+@media(min-width : 768px){
+    .articles{
+        display : flex;
+        gap : 1rem;
+        padding: .8rem 1rem;
+    }
+    .my-photo{
+        width : 16.875rem ;
+        height: 16.875rem;
+        margin-right: 1rem;
+    }
+    .my-name{
+        display: flex;
+        flex-direction: row;
+        
+    }
+    #intro{
+        height: 500px;
+    }
+
+
 }
